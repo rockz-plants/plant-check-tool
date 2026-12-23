@@ -10,7 +10,7 @@
 <meta name="description" content="植物出问题了？拍照或选症状，马上知道原因和处理办法。没出问题也能搜名字直接看养护方法。自由人花卉绿植出品。">
 <meta property="og:title" content="植物问诊室 · 查问题 · 看养护">
 <meta property="og:description" content="植物出问题了？拍照或选症状，马上知道原因和处理办法。没出问题也能搜名字直接看养护方法。自由人花卉绿植出品。">
-<meta property="og:image" content="https://zhangyan88073-rock.github.io/plant-check-tool/cover.jpg">
+<meta property="og:image" content="https://rockz-plants.github.io/plant-check-tool/cover.jpg">
 <meta property="og:type" content="website">
 <style>
 :root{
@@ -1282,7 +1282,7 @@ function showCare(p,from){
   lines.push("四季要点："+seasons.map(function(x){return x[0]+"—"+x[1];}).join("；"));
   lines.push("以上为一般养护建议，请结合您家实际环境（光照、温度、湿度、通风、盆土干湿）灵活调整，天数和距离仅供参考，不要照着天数硬浇。");
   lines.push("老板微信：自由人花卉绿植（bye_20240416）· 在丰台区玉泉营花卉创意园做绿植");
-  lines.push("植物问诊室（查问题 · 看养护）：https://zhangyan88073-rock.github.io/plant-check-tool/");
+  lines.push("植物问诊室（查问题 · 看养护）：https://rockz-plants.github.io/plant-check-tool/");
   careText=lines.join("\n");
   showPage("Care");
 }
@@ -1379,7 +1379,7 @@ function renderResult(){
   });
   lines.push("日常养护：浇水—"+prof.water+"；浇水节奏参考—"+freqOf(p,prof)+"；光照—"+prof.light+"；温度—"+prof.temp+"；湿度—"+(prof.humidity||"普通室内湿度"));
   lines.push("老板微信：自由人花卉绿植（bye_20240416）· 在丰台区玉泉营花卉创意园做绿植");
-  lines.push("植物问诊室（查问题 · 看养护）：https://zhangyan88073-rock.github.io/plant-check-tool/");
+  lines.push("植物问诊室（查问题 · 看养护）：https://rockz-plants.github.io/plant-check-tool/");
   resultText=lines.join("\n");
   syms.forEach(function(s){track("诊断",SYM_NAME[s],p.name);});
   showPage(3);
