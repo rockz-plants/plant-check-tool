@@ -1,0 +1,21 @@
+name: restore-assets
+on:
+  push:
+    paths: ['assets.zip.part-*']
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip assets
+        run: |
+          cat assets.zip.part-* > assets.zip
+          unzip -q -o assets.zip
+          rm assets.zip assets.zip.part-*
+          git config user.name "rockz-plants"
+          git config user.email "rockz-plants@users.noreply.github.com"
+          git add -A
+          git commit -m "恢复植物照片与识别模型资产"
+          git push
